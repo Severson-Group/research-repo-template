@@ -21,8 +21,8 @@ When documenting a power electronics cabinet in a research repository, follow th
 - **Folder Naming:** Use `prototypes/power-electronics/` for repositories with a single cabinet. If a repository includes multiple cabinets, create a dedicated dash-case subfolder for each (e.g., `prototypes/bp6-cabinet/`, `prototypes/amb-char-cabinet/`, `prototypes/force-drive/`).
 - **Act as a Table of Contents:** Keep the cabinet `README.md` high-level and easy to scan. Link to detailed files rather than embedding full pinout tables or bills of materials directly in the `README.md`.
 - **Required Links:** Every cabinet `README.md` should include dedicated sections linking to:
-  1. **AMDC Connections:** Always link to `./amdc-cabinet-specification.md` for detailed AMDC pinouts, PWM indices, expansion ports, and sensor mappings.
-  2. **Electrical Connections:** Link to an exported electrical schematic PDF (e.g., `./<cabinet-name>-schematic.pdf`) and its source CAD folder (e.g., `./cad/cabinet-schematic/`). For legacy cabinets without standalone schematics, point to the connection and grounding diagrams in `./amdc-cabinet-specification.md`.
+  1. **AMDC Connections:** Always link to `./amdc-cabinet-specification.md` for detailed AMDC pinouts, PWM indices, expansion ports, and sensor mappings. See [amdc-cabinet-specification.md](./amdc-cabinet-specification.md) for instructions and a starter template.
+  2. **Electrical Connections:** Link to an exported electrical schematic PDF (e.g., `./<cabinet-name>-schematic.pdf`) and its source CAD folder (e.g., `./cad/cabinet-schematic/`). For legacy cabinets without standalone schematics, point to the connection and grounding diagrams in [amdc-cabinet-specification.md](./amdc-cabinet-specification.md).
   3. **Procurement:** Link to `./procurement/` (containing `README.md`, `bom.csv`, and vendor quotes). If procurement records do not exist (e.g., legacy or externally built hardware), keep the section and explicitly state why they are unavailable.
 - **Cabinet Ratings Table:** Include a `Cabinet Ratings` table summarizing key electrical and operating limits (see example below). Customize the rows for your specific hardware (e.g., switching converter vs. linear amplifier), cite datasheets or manuals for each value, and note limiting conditions in the `Comment` column (e.g., operating mode, duration, temperature, or bus-voltage limit).
 
@@ -47,7 +47,7 @@ Copy the template below into your cabinet's `README.md` and replace the italiciz
 
 ## Purpose of Document
 
-This README documents the power electronics for the _cabinet name_ capital equipment fabricated for the _project name_ project. This documentation includes the overall cabinet design, operating ratings, AMDC interface, electrical connections, and procurement information.
+This article provides instructions and a Markdown template for creating a power electronics cabinet `README.md`. Every power electronics cabinet folder in a research repository should use this structure. The `README.md` serves as a table of contents for the cabinet specifying ratings and linking to the [AMDC interface specification](./amdc-cabinet-specification.md), CAD files and electrical schematics, and procurement information.
 
 ## Overview
 
