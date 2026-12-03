@@ -102,7 +102,7 @@ Examples of cabinet READMEs in our various repositories:
 - [Force Drive Cabinet (`nsf_pfi_bearingless`)](https://github.com/Severson-Group/nsf_pfi_bearingless/blob/main/prototypes/force-drive/README.md) — Custom eLev Full Bridge Converter cabinet with bulleted eLev hardware overview, KiCad schematic PDF, and procurement links.
 
 > [!Tip]
-> Our cabinet guidelines evolve over time. If you find descrepancies betwen these examples and our guidelines here, please follow the guidelines as they are the most up to date.
+> Our cabinet guidelines evolve over time. If you find discrepancies between these examples and our guidelines here, please follow the guidelines as they are the most up to date.
 
 ## Related Issues / PRs
 
