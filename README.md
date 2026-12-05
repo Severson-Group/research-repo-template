@@ -87,10 +87,11 @@ Use the `markdownlint` extension in VS Code (Extension ID `DavidAnson.vscode-mar
 
 #### Configuration <!-- omit from toc -->
 
-For optimal lint configuration, use the [`.markdownlint.json`](./.markdownlint.json) file. This file contains four key settings:
+For optimal lint configuration, use the [`.markdownlint.json`](./.markdownlint.json) file. This file contains five key settings:
 
 - `"MD013": false`: disables the line-length rule, preventing warnings when lines exceed 80 characters.
 - `"MD033": false`: disables the no-inline-html rule, allowing us to embed images using HTML.
+- `"MD004": { "style": "dash" }`: enforces that the `-` character is used to create non-numerated lists.
 - `"MD049": { "style": "underscore" }`: enforces the `_` character to italicize text.
 - `"MD050": { "style": "asterisk" }`: enforces the `*` character to bold text.
 
