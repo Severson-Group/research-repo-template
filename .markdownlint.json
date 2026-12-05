@@ -1,6 +1,6 @@
 {
-  "MD033": false,
   "MD013": false,
+  "MD033": false,
   "MD004": { "style": "dash" },
   "MD049": { "style": "underscore" },
   "MD050": { "style": "asterisk" }
