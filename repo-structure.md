@@ -111,11 +111,14 @@ research repo
 │   │   └── 20xx/
 │   └── proposal/ 
 │
-├── prototypes/     (design archive of prototypes used in the project)
-│   ├── power-electronics/      (or locate in instrumentation)
-│   │   ├── README.md               (include connection tables)
-│   │   ├── connection-schematic.svg
-│   │   └── ... (follow other prototype folders' structure) 
+├── prototypes/ (design archive of prototypes used in the project)
+│   ├── power-electronics/          (or named per cabinet, e.g., bp6-cabinet/, if multiple exist)
+│   │   ├── README.md               (cabinet overview, ratings table, and links to key documentation)
+│   │   ├── amdc-cabinet-specification.md   (AMDC pinouts, PWM indices, and sensor mappings)
+│   │   ├── cabinet-schematic.pdf   (exported electrical schematic; or connection-schematic.svg)
+│   │   ├── cad/
+│   │   │   └── cabinet-schematic/  (KiCad source files)
+│   │   └── procurement/            (follows prototype procurement structure below)
 │   ├── prototype-1-name/
 │   │   ├── README.md               (prototype overview, often includes nameplate)
 │   │   ├── cad/
