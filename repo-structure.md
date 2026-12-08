@@ -127,13 +127,12 @@ research repo
 │   │   │   ├── assy.sldasm         (optionally sorted into folders)
 │   │   │   ├── drawings/
 │   │   │   │   ├── *.slddrw
-│   │   │   │   └── *.pdf
+│   │   │   │   └── *.pdf           (all assy drawings have BOMs)
 │   │   │   └── hardware/           (standard, off-the-shelf parts like bolts, nuts, sensors)
 │   │   │       ├── *.sldprt
 │   │   │       └── *.step
 │   │   └── procurement/
-│   │       ├── README.md           (include table summarizing all orders)
-│   │       ├── bom.csv             (optional, can instead be a table embedded in README.md)
+│   │       ├── README.md           (include purchasing list in table form of all necessary items purchased)
 │   │       ├── major-component-1/  (rename based on component)
 │   │       │   ├── README.md       (summarize specification, results of quoting process, links to key files)
 │   │       │   ├── quote-1.pdf
